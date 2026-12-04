@@ -1,0 +1,20 @@
+{
+  "name": "cpsat_logutils",
+  "package": "cpsat-logutils",
+  "version": "1.0.0",
+  "title": "مكتبة cpsat_logutils — مكتبة cpsat_logutils للغة APL للغة APL",
+  "description": "مكتبة cpsat_logutils للغة APL. كلمات عربية للغة APL تلف حزمة cpsat_logutils.",
+  "entry": "cpsat_logutils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cpsat-logutils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cpsat_logutils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cpsat_logutils"
+}
