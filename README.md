@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة cpsat_logutils للغة APL
 
 مكتبة cpsat_logutils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cpsat_logutils`.
